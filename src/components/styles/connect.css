@@ -1,0 +1,30 @@
+img {
+    width:  80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%; /* Kreisrund passend zur Toggle-Form */
+    border: 2px solid #e2e8f0; /* Dezenter Rahmen ums Bild */
+    flex-shrink: 0; /* Verhindert, dass das Bild auf schmalen Handys gequetscht wird */
+}
+
+/* Die User-Card im modernen Toggle-/Pillen-Style */
+.user-card {
+    display: flex;
+    justify-content: space-between; /* Verteilt Bild links und Infos rechts sauber */
+    align-items: center;
+    gap: 12px;
+
+    /* Toggle-Optik */
+    background-color: #E8F5E9;
+    border: 1px solid #e2e8f0; /* Feiner, moderner Rahmen statt dickem #333 */
+    border-radius: 9999px;     /* Perfekte Kapselform */
+
+    /* Innen- und Außenabstände */
+    padding: 8px 24px 8px 8px; /* Links eng am runden Bild, rechts mehr Luft für Text */
+    margin-bottom: 14px;
+
+    /* Sanfter App-Schatten & Klick-Effekt */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    cursor: pointer;
+}

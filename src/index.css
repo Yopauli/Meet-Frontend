@@ -1,0 +1,42 @@
+/* allgemeine Einstellungen  */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f6f9; /* Helles, freundliches App-Grau */
+    color: #1e293b;
+    margin: 0;
+    padding: 16px;
+    padding-bottom: 90px; /* Platz für deinen fixierten Footer lassen */
+}
+
+/* Dein bestehender Footer etwas aufgehübscht */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.03);
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 18px 0; /* Etwas kompakter als 35px für Mobile */
+}
+
+nav button {
+    border: none;
+    background: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #475569;
+    cursor: pointer;
+}
+
+
+
+
+
