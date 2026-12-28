@@ -11,14 +11,25 @@
 }
 
 .profile-tag {
+    background-color: #BDBDBD;
     display: flex;
     align-items: center;
     gap: 12px;
-    background-color: #E8F5E9;
     border: 1px solid #e0e0e0;
     border-radius: 12px;
     width: 100%;
 }
+
+.profile-tag.active{
+    background-color: #E8F5E9;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    width: 100%;
+}
+
 
 .user-name{
     font-size: 22px;

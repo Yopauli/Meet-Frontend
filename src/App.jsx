@@ -10,13 +10,23 @@ import "./index.css";
 
 export default function App() {
     const [activeTab, setActiveTab] = useState("Me");
+    const [activeTimeButton, setActiveTimeButton] = useState(null);
+    const [live, setLive] = useState(false);
 
 
     return (
         <>
             <main>
-                {activeTab === "Me" && <Me/>}
-                {activeTab === "Connect" && <Connect/>}
+                {activeTab === "Me" &&
+                    <Me live={live}
+                        setLive={setLive}
+                        activeTimeButton={activeTimeButton}
+                        setActiveTimeButton={setActiveTimeButton}/>}
+                {activeTab === "Connect" &&
+                    <Connect
+                        live={live}
+                        setLive={setLive}
+                    />}
                 {activeTab === "Settings" && <Settings/>}
             </main>
             <NavigationBar onChangeTab={setActiveTab}/>
